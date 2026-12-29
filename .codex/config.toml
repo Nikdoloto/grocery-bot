@@ -1,0 +1,3 @@
+[mcp_servers.lenta]
+enabled = true
+url = "https://mcp.lenta.com/mcp"
