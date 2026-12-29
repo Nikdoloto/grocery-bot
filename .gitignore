@@ -1,0 +1,13 @@
+# Списки, адреса, чеки, ссылки на корзины и браузерные сессии
+private/
+*.local.*
+.env*
+Lenta_purchase_preferences.md
+*.log
+*.har
+*.sqlite*
+cookies*
+storageState*
+__pycache__/
+.venv/
+.pytest_cache/
